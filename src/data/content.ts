@@ -78,7 +78,7 @@ export const gallery: GalleryItem[] = [ // put photos in public/gallery/ and edi
   { image: "/gallery/Feli.jpeg", caption: "Kainotomia Closing Ceremony - Sept 2026", size: "wide" }
 ];
 export interface Person { name: string; role: string; photo: string }
-export const mentor = { name: "Dr. Smita Pallavi", role: "Faculty Sponsor", photo: "/team/smita.jpg", designation: "Assistant Professor, BIT Mesra, Patna Campus" };
+export const mentor = { name: "Dr. Smita Pallavi", role: "Faculty Sponsor", photo: "/team/smita.jpg", designation: "Assistant Professor, Dept. of CSE, BIT Mesra, Patna Campus" };
 export const core: Person[] = [
   { name: "Sarvagya Dwivedi", role: "Chair", photo: "/team/sarvagya.jpeg" },
   { name: "Shashwat Singh", role: "Vice-Chair", photo: "/team/shashwat.jpg" },

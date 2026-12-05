@@ -1,0 +1,19 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --bg:#EEF4F8; --fg:#000; --card:rgba(255,255,255,.7); --line:rgba(0,0,0,.14); --p:0; }
+.dark { --bg:#0A2A44; --fg:#fff; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.16); }
+html { scroll-behavior:smooth; }
+body { color:var(--fg); font-family:'IBM Plex Sans',sans-serif;
+  background:linear-gradient(170deg,var(--bg) 0%,color-mix(in srgb,#0085CA calc(var(--p)*1%),var(--bg)) 100%) fixed; }
+@keyframes slide { to { transform:translateX(-50%); } }
+.track { animation:slide 70s linear infinite; width:max-content; }
+.track:hover { animation-play-state:paused; }
+.reveal { opacity:0; transform:translateY(48px) scale(.97); transition:all .8s cubic-bezier(.2,.7,.2,1); }
+.reveal.in { opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce) { .track{animation:none} .reveal{opacity:1;transform:none;transition:none} html{scroll-behavior:auto} }
+:focus-visible { outline:2px solid #0085CA; outline-offset:3px; }
+.field { width:100%; border:1px solid var(--line); background:var(--card); border-radius:.75rem; padding:.6rem .9rem; color:var(--fg); }
+:root { --hero:radial-gradient(ellipse 90% 70% at 50% 25%,rgba(0,133,202,.5),transparent 70%),linear-gradient(180deg,rgba(0,90,160,.3),rgba(0,40,90,.08)); }
+.dark { --bg:#061B2E; --hero:radial-gradient(ellipse 80% 60% at 50% 20%,rgba(0,133,202,.38),transparent 65%),linear-gradient(180deg,rgba(3,16,28,.3),rgba(6,39,66,.12)); }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-18px)} }
+.float { animation:float 9s ease-in-out infinite; }
+@media (prefers-reduced-motion:reduce) { .float{animation:none} }

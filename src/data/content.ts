@@ -15,7 +15,7 @@ export const nav = [
 ];
 export const quote = {
   text: "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
-  author: "Alan Turing", image: "/turing.webp", // add a public domain portrait here
+  author: "Sir Alan Turing", image: "/turing.webp", // add a public domain portrait here
 };
 export const about = {
   whatIsAcm: "ACM is the world's largest educational and scientific computing society. It promotes research, hosts global conferences and offers professional development. ACM India works to expand the impact of computing in the country.",

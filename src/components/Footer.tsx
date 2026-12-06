@@ -8,6 +8,7 @@ export default function Footer() {
           <p className="mt-3 font-display text-2xl">{site.name}</p><p className="text-sm opacity-70">{site.address}</p></div>
         <div className="grid gap-1 text-sm">{nav.map((n) => <Link key={n.to} to={n.to} className="hover:text-brand">{n.label}</Link>)}</div>
         <div className="grid gap-1 text-sm">
+          <a href={`mailto:${site.email}`} className="hover:text-brand">{site.email}</a>
           <a href={site.linkedin} className="hover:text-brand">LinkedIn @bitpatna-acm</a>
           <a href={site.instagram} className="hover:text-brand">Instagram @bitp.acm</a>
           {site.phones.map((p) => <a key={p} href={`tel:${p.replace(/\s/g, "")}`} className="hover:text-brand">{p}</a>)}

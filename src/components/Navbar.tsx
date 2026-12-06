@@ -10,7 +10,7 @@ const Moon = ({ c }: { c: string }) => (
 );
 
 export default function Navbar() {
-  const [solid, setSolid] = useState(false), [dark, setDark] = useState(false), [open, setOpen] = useState(false);
+  const [solid, setSolid] = useState(false), [dark, setDark] = useState(true), [open, setOpen] = useState(false);
   useEffect(() => { const f = () => setSolid(scrollY > 40); f(); addEventListener("scroll", f, { passive: true }); return () => removeEventListener("scroll", f); }, []);
   useEffect(() => { document.documentElement.classList.toggle("dark", dark); }, [dark]);
   return (

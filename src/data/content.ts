@@ -7,7 +7,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/company/bitpatna-acm/",
   phones: ["+91 6306875046"],
   email: "bitpacm@bitmesra.ac.in",
-  address: "Birla Institute of Technology, Mesra, Patna Campus",
+  address: "Birla Institute of Technology, Mesra, Patna Campus, PO BV College, Near JPNI Airport, Patna, Bihar, PIN - 800014",
 };
 export const nav = [
   { to: "/", label: "Home" }, { to: "/about", label: "About" }, { to: "/domains", label: "Our Domains" },
@@ -27,7 +27,7 @@ export const about = {
     { title: "Collaborate", body: "Hackathons, group projects and open source that mirror industry work." },
   ],
   benefits: ["Networking opportunities", "Access to ACM resources worldwide", "Technical growth and competitive exposure", "Exposure to research and innovation", "Leadership and organisational experience"],
-  membership: ["Technical test with a cutoff score", "Resume based interview", "Wild card: the Chair may invite someone for excellence outside academics"],
+  membership: ["Technical test with a cutoff score", "Résumé based interview", "Wild card: the Chair may invite someone for excellence outside academics"],
 };
 export const domains = [
   { id: "fullstack", name: "Full Stack Development" },
@@ -42,14 +42,14 @@ export interface EventItem {
   photos: string[]; // add event photos here, e.g. "/events/robotics-1.jpg" (files go in public/events/)
 }
 export const events: EventItem[] = [
-  { name: "3-Day Workshop on Robotics and CV for Robots", posters: ["/posters/RoboticsWrkshp.png"], dates: "6 to 8 March 2026", venue: "Online webinar, free for all students",
+  { name: "3-Day Workshop on Robotics and Autonomous Systems", posters: ["/posters/RoboticsWrkshp.png"], dates: "6 to 8 March 2026", venue: "Online webinar, free for all students",
     topics: ["Foundations of robotics", "ROS2 and autonomous navigation", "Computer vision, AI and reinforcement learning"],
     speakers: ["Mr. Shreyash Gadgil, Principal Engineer, Robotics, Technology Innovation Hub, IIT Bombay"],
     brief: "Foundations to AI and autonomous systems in three days.",
     description: "Day 1 covers kinematics, sensors, actuators and robot architecture. Day 2 covers ROS2, path planning and SLAM. Day 3 covers computer vision, reinforcement learning and a career roadmap for robotics.",
     photos: [] },
   { name: "Kainotomia 2026 Workshops", posters: ["/posters/KainotomiaWorkshop_1.jpeg", "/posters/KainotomiaWorkshop_2.jpeg", "/posters/KainotomiaWorkshop_3.jpeg"],
-    dates: "24, 25 and 31 August 2026", time: "6:30 PM onwards", venue: "Online mode, in association with Divya Club",
+    dates: "24, 25 and 31 August 2026", time: "6:30 PM onwards", venue: "Online mode, in association with Divya Club, BIT Patna",
     topics: ["Artificial intelligence", "Generative and multimodal AI", "Quantum computing", "Multimodal LLMs"],
     speakers: ["Dr. Joydeep Chandra, Assistant Professor, Dept. of CSE, IIT Patna", "Dr. Manish Kumar Pandey, Assistant Professor & HoD, Dept. of QEDS, BIT Mesra", "Dr. Naveen Saini, Assistant Professor, Dept. of IT, IIIT Allahabad"],
     brief: "Three expert talks on the future of AI.",

@@ -22,7 +22,7 @@ export default function Contact() {
         <p role="status" className="text-sm">{state === "ok" && "Message sent. We will reply soon."}{state === "err" && `Could not send. Please email ${site.email} directly.`}</p>
       </form>
       <div className="space-y-2"><div className="mb-4 flex items-center gap-4"><img src={site.logos.acm} alt="ACM" className="h-20" /><img src={site.logos.chapter} alt="BIT Patna ACM Student Chapter" className="h-20" /></div>
-        <p>{site.address}</p><p>{site.email}</p>{site.phones.map((p) => <p key={p}>{p}</p>)}<a className="text-brand" href={site.instagram}>@bitp.acm on Instagram</a><br></br><a className="text-brand" href={site.linkedin}>bitpatna-acm on LinkedIn</a></div>
+        <p>{site.address}</p><p><a className="text-brand" href={`mailto:${site.email}`}>{site.email}</a></p>{site.phones.map((p) => <p key={p}>{p}</p>)}<a className="text-brand" href={site.instagram}>@bitp.acm on Instagram</a><br></br><a className="text-brand" href={site.linkedin}>bitpatna-acm on LinkedIn</a></div>
     </div></PageShell>
   );
 }

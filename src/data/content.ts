@@ -86,4 +86,4 @@ export const core: Person[] = [
   { name: "Amon Harsh", role: "Treasurer", photo: "/team/amon.jpg" },
   { name: "Viraj Kumar", role: "Membership Chair", photo: "/team/viraj.jpg" },
 ];
-export const members: string[] = ["Priyanshu Kumar","Anubhav Ratan","Punyak Ayush","Rohit Kumar","Sarthak Jaiswal","Preyansh Kumar Singh","Krishna Rathore","Arnav Chand","Ahsan Abdullah","Rudra Kumar","Kshitiz Tiwari","Aditya Shrivastava"];
+export const members: string[] = ["Priyanshu Kumar","Anubhav Ratan","Punyak Ayush","Rohit Kumar","Ashwin Singh","Sarthak Jaiswal","Preyansh Kumar Singh","Krishna Rathore","Arnav Chand","Ahsan Abdullah","Rudra Kumar","Kshitiz Tiwari","Aditya Shrivastava"];
